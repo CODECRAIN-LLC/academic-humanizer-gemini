@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "academic-humanizer",
+  "displayName": "Academic Humanizer",
+  "version": "1.0.0",
+  "description": "Academic AI trained on your own papers: rewrites drafts and Word files in your writing style and checks every citation and number.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Rewrite this paragraph of my draft in my style with Academic Humanizer.",
+    "Give me an upload link to rewrite my thesis chapter (Word file) in my style.",
+    "Is my Academic Humanizer writing style ready?"
+  ],
+  "author": {
+    "name": "tlooto",
+    "email": "contact@tlooto.com",
+    "url": "https://academichumanizer.ai"
+  },
+  "homepage": "https://academichumanizer.ai/connect?utm_source=gemini_extension&utm_medium=listing&utm_campaign=mcp_launch",
+  "repository": "https://github.com/CODECRAIN-LLC/academic-humanizer-gemini",
+  "license": "MIT",
+  "keywords": [
+    "academic writing",
+    "writing style",
+    "thesis",
+    "manuscript",
+    "research paper",
+    "docx",
+    "hwpx"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "academic-humanizer",
+  "version": "1.0.0",
+  "description": "Academic AI trained on your own papers: rewrites drafts and Word files in your writing style and checks every citation and number.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "humanizer": {
+      "type": "http",
+      "url": "https://academichumanizer.ai/mcp",
+      "timeout": 600000
+    }
+  }
+}
