@@ -37,7 +37,7 @@ context file that tells the agent which tool fits each request.
   connection and return to the terminal.
 - Antigravity: open `/plugin`, expand Academic Humanizer under Installed and choose Sign in.
 
-Runs use the credits of your Academic Humanizer account: 1 credit per 3,000 characters, and 10 credits when you sign up.
+Runs use the credits of your Academic Humanizer account: 1 credit per 3,000 characters, and 3 credits when you sign up.
 To end access, open Academic Humanizer → Settings → Connected AI apps → Disconnect.
 
 ## Try it
